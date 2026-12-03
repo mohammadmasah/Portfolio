@@ -59,7 +59,8 @@ def file_for(url):
 
 
 slugs = [p.stem for p in Path('_projects_en').glob('*.md')]
-assert len(slugs) == len(list(Path('_posts').glob('*.md'))) == 11
+project_count = len(slugs)
+assert project_count == len(list(Path('_posts').glob('*.md'))) > 0
 routes = ['/', '/about.html', '/contact.html', '/categories.html', '/privacy-policy.html',
           '/tags.html', '/authors-list.html', '/author-jane.html', '/author-sal.html', '/404.html']
 routes += [f'/{slug}/' for slug in slugs]
@@ -97,12 +98,12 @@ for route in routes:
                 assert version[0] == expected_asset_version, (url, asset)
             asset_versions.add(version[0])
         documents = json.loads(page.search_text)
-        assert len(documents) == 15, (url, 'search document count', len(documents))
-        assert len({doc['url'] for doc in documents}) == 15
+        assert len(documents) == project_count + 4, (url, 'search document count', len(documents))
+        assert len({doc['url'] for doc in documents}) == project_count + 4
         assert all(doc['url'].startswith('/en/') == (lang == 'en') for doc in documents), url
         assert all(file_for(doc['url']).is_file() for doc in documents), url
         if route == '/categories.html':
-            assert len(page.cards) == len({c['href'] for c in page.cards}) == 11
+            assert len(page.cards) == len({c['href'] for c in page.cards}) == project_count
             assert all(card['data-categories'] for card in page.cards)
             assert page.cards[0]['href'] == prefix + '/project-11/'
             assert all(card.get('data-search') for card in page.cards)
@@ -111,4 +112,4 @@ assert len(asset_versions) == 1, ('inconsistent asset versions', asset_versions)
 
 # The English collection must not pollute the French project count or feed.
 assert '/en/' not in (root / 'feed.xml').read_text()
-print(f'PASS: {len(routes) * 2} localized pages, paired language switches, internal links, anchors, search indexes, versioned assets and 11 projects per language.')
+print(f'PASS: {len(routes) * 2} localized pages, paired language switches, internal links, anchors, search indexes, versioned assets and {project_count} projects per language.')

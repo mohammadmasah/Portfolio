@@ -13,6 +13,9 @@ locale: fr_FR
 permalink: /categories.html
 ---
 {% include locale.html %}
+{% assign featured_projects = all_projects | where: 'slug', 'project-11' %}
+{% assign other_projects = all_projects | where_exp: 'project', "project.slug != 'project-11'" %}
+{% assign catalog_projects = featured_projects | concat: other_projects %}
 <div class="portfolio-home project-catalog hp-shell" id="see-more">
   <header class="catalog-header">
     <div>
@@ -33,10 +36,10 @@ permalink: /categories.html
     </div>
     <label class="catalog-search"><span class="sr-only">Rechercher des projets ou des technologies</span><span aria-hidden="true">⌕</span><input type="search" placeholder="Rechercher un projet, une technologie…" autocomplete="off" id="catalog-search"></label>
   </div>
-  <div class="catalog-results"><p id="catalog-count" role="status" aria-live="polite" aria-atomic="true">{{ site.posts.size }} projets</p><span>Les plus récents en premier</span></div>
+  <div class="catalog-results"><p id="catalog-count" role="status" aria-live="polite" aria-atomic="true">{{ site.posts.size }} projets</p><span>Projet à la une, puis les plus récents</span></div>
 
   <div class="hp-project-grid catalog-grid" id="catalog-grid">
-    {% for post in all_projects %}
+    {% for post in catalog_projects %}
     {% assign curated = home_projects | where: 'url', post.fr_url | first %}
     {% assign details = project_data[post.slug] %}
     {% assign catalog = catalog_data[post.slug] %}

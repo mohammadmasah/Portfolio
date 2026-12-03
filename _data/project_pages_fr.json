@@ -184,5 +184,20 @@
         "url": "https://github.com/mohammadmasah/persona.git"
       }
     ]
+  },
+  "project-12": {
+    "stack": [
+      "PHP 8.5",
+      "MySQL",
+      "PDO",
+      "MVC",
+      "ORM"
+    ],
+    "resources": [
+      {
+        "label": "Voir le code sur GitHub",
+        "url": "https://github.com/mohammadmasah/piePHP"
+      }
+    ]
   }
 }

@@ -62,5 +62,12 @@
     "filters": [
       "frontend"
     ]
+  },
+  "project-12": {
+    "category": "Framework MVC et backend PHP",
+    "filters": [
+      "backend",
+      "frontend"
+    ]
   }
 }

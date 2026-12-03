@@ -28,6 +28,20 @@
     ]
   },
   {
+    "url": "/project-12/",
+    "title": "PiePHP",
+    "category": "Framework MVC et backend PHP",
+    "image": "/assets/images/piephp-architecture.svg",
+    "description": "Un framework MVC PHP développé en équipe, avec routeur, ORM et moteur de templates maison. Son application My Cinema permet de consulter et gérer les films, les genres, les profils et l’historique de visionnage.",
+    "stack": [
+      "PHP 8.5",
+      "MySQL",
+      "PDO",
+      "MVC",
+      "ORM"
+    ]
+  },
+  {
     "url": "/project-10/",
     "title": "Newsletter IA automatisée",
     "category": "Automatisation de workflows",

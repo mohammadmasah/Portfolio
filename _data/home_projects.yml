@@ -10,6 +10,12 @@
   image: /assets/images/job-tracker-hero.png
   description: Track applications and practise interviews with contextual AI. Built with FastAPI and LangChain, using local Ollama or your own OpenAI, Gemini or Claude API key.
   stack: [FastAPI, LangChain, Ollama, PostgreSQL, Tailwind CSS, React, Docker]
+- url: /project-12/
+  title: PiePHP
+  category: PHP backend & MVC framework
+  image: /assets/images/piephp-architecture.svg
+  description: A PHP MVC framework built as a team, with a custom router, ORM and template engine. Its My Cinema application supports browsing and managing films, genres, profiles and viewing history.
+  stack: [PHP 8.5, MySQL, PDO, MVC, ORM]
 - url: /project-10/
   title: AI Newsletter Automation
   category: Workflow automation
