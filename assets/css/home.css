@@ -130,7 +130,16 @@ body.home-redesign { --hp-header-height: 72px; padding-top: var(--hp-header-heig
 }
 @media (max-width: 700px) {
   .hp-shell { width: calc(100% - 36px); }
-  .hp-hero { grid-template-columns: 1fr; padding-block: 38px; gap: 30px; }
+  .hp-hero { grid-template-columns: minmax(0, 1fr); padding-block: 36px; gap: 0; }
+  .hp-hero > .hp-spotlight { display: none; }
+  .hp-hero-copy { min-width: 0; }
+  .portfolio-home h1.hp-hero-title { font-size: clamp(32px, 8.6vw, 44px); line-height: 1.13; margin-bottom: 22px; text-wrap: balance; }
+  .hp-hero-title em { display: block; margin-top: 8px; }
+  .hp-hero .hp-intro { font-size: 14px; line-height: 1.75; margin-bottom: 24px; }
+  .hp-hero .hp-actions { flex-direction: column; gap: 10px; }
+  .hp-hero .hp-button { min-height: 48px; font-size: 13px; padding: 12px 16px; }
+  .hp-hero .hp-proof { margin-top: 26px; padding-top: 20px; gap: 12px; }
+  .hp-hero .hp-proof > div > span { font-size: 11px; line-height: 1.55; }
   .portfolio-home h1 { font-size: 22px; }
   .portfolio-home h1 > span { font-size: 48px; }
   .hp-intro { font-size: 13px; }
