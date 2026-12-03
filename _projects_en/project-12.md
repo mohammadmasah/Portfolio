@@ -4,7 +4,7 @@ title: "PiePHP"
 image: "/assets/images/piephp-architecture.svg"
 description: "A PHP MVC framework built as a team, with a custom router, ORM and template engine. Its My Cinema application supports browsing and managing films, genres, profiles and viewing history."
 author: mohammad masah
-overview_title: "A custom PHP framework powering My Cinema"
+overview_title: "My role and contributions"
 tags: [PHP, MySQL, Backend, MVC, ORM]
 categories: [See more]
 slug: project-12
@@ -15,6 +15,16 @@ lang: en
 locale: en_GB
 ---
 <div class="project-overview" lang="en">
+  <p class="project-lead"><strong>My role: PHP developer in a two-person project, focusing on the framework infrastructure and My Cinema features.</strong></p>
+  <ul>
+    <li>Developed the MVC infrastructure, routing and class autoloading.</li>
+    <li>Implemented registration, input validation and user data management.</li>
+    <li>Developed the <strong>Entity</strong> class and the custom <strong>TemplateEngine</strong>.</li>
+    <li>Designed the database structure and relationships for <strong>My Cinema</strong>.</li>
+    <li>Developed genre management, the film catalogue and detail pages, and users’ viewing history.</li>
+  </ul>
+
+  <h2>The project: a custom PHP framework powering My Cinema</h2>
   <p class="project-lead"><strong>PiePHP</strong> is a team project: building the foundations of a PHP framework and using them in <strong>My Cinema</strong>, a film management application. The focus is backend architecture, data persistence and separation of responsibilities.</p>
 
   <h2>A custom MVC framework, layer by layer</h2>
