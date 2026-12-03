@@ -15,7 +15,7 @@
   category: PHP backend & MVC framework
   image: /assets/images/piephp-architecture.svg
   description: A PHP MVC framework built as a team, with a custom router, ORM and template engine. Its My Cinema application supports browsing and managing films, genres, profiles and viewing history.
-  stack: [PHP 8.5, MySQL, PDO, MVC, ORM]
+  stack: [PHP 8.5, MySQL, PDO, MVC, ORM, Docker]
 - url: /project-10/
   title: AI Newsletter Automation
   category: Workflow automation
