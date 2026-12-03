@@ -22,5 +22,6 @@
     {% endfor %}
   </div>
   <button class="hp-carousel-arrow hp-carousel-next" type="button" aria-label="{{ carousel_next }}" aria-controls="project-slides" hidden><span aria-hidden="true">&gt;</span></button>
+  <div class="hp-carousel-mobile-status"><span data-carousel-position aria-live="polite" aria-atomic="true">01 / {{ home_projects.size | prepend: '0' }}</span><span>{% if language == 'en' %}Swipe to explore{% else %}Glissez pour découvrir{% endif %}</span></div>
   <button class="hp-carousel-toggle" type="button" data-pause-label="{{ carousel_pause }}" data-play-label="{{ carousel_play }}" hidden>{{ carousel_pause }}</button>
 </div>
