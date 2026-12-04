@@ -1,0 +1,12 @@
+<div class="hp-spotlight-image">
+  <picture>
+    {% if include.project.url == '/project-11/' %}
+      {% comment %}The spotlight is hidden on phones. Avoid downloading its desktop image there.{% endcomment %}
+      <source media="(max-width: 700px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+      <source type="image/webp"
+        srcset="{{ '/assets/images/job-tracker-hero-640.webp' | relative_url }} 640w, {{ '/assets/images/job-tracker-hero-1080.webp' | relative_url }} 1080w, {{ '/assets/images/job-tracker-hero-1600.webp' | relative_url }} 1600w"
+        sizes="(max-width: 1000px) calc(48vw - 45px), (max-width: 1244px) calc(48vw - 64px), 528px">
+    {% endif %}
+    <img src="{{ include.project.image | relative_url }}" alt="{{ include.alt | escape }}" width="2940" height="1674" fetchpriority="high">
+  </picture>
+</div>

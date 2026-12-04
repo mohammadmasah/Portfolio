@@ -23,7 +23,8 @@ permalink: /en/
     {% assign spotlight = home_projects | where: "url", "/project-11/" | first %}
     <a class="hp-spotlight" href="{{ spotlight.url | prepend: locale_prefix | relative_url }}" aria-label="Explore {{ spotlight.title | escape }}, my featured project">
       <div class="hp-window-bar"><span class="hp-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>PROJECT SPOTLIGHT</span><span aria-hidden="true">↗</span></div>
-      <div class="hp-spotlight-image"><img src="{{ spotlight.image | relative_url }}" alt="{{ spotlight.title | escape }} project preview" width="800" height="500" fetchpriority="high"></div>
+      {% assign spotlight_alt = spotlight.title | append: ' project preview' %}
+      {% include spotlight-image.html project=spotlight alt=spotlight_alt %}
       <div class="hp-spotlight-body"><span class="hp-label">{{ spotlight.category }}</span><h2>{{ spotlight.title }}<span aria-hidden="true">↗</span></h2><p>{{ spotlight.description }}</p><div class="hp-tags">{% for tech in spotlight.stack %}<span>{{ tech }}</span>{% endfor %}</div></div>
     </a>
   </section>
