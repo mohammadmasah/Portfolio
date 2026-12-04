@@ -15,7 +15,7 @@ layout: default
         <div class="project-hero-actions">{% for resource in project_info.resources %}{% if forloop.first or page.hero_resources %}<a class="hp-button" href="{% if resource.url contains '://' %}{{ resource.url }}{% else %}{{ resource.url | relative_url }}{% endif %}">{{ resource.label }} <span aria-hidden="true">↗</span></a>{% endif %}{% endfor %}<a class="hp-text-link" href="#project-overview">{{ t.details }} <span aria-hidden="true">↓</span></a></div>
       </div>
       {% if page.image %}
-      <figure class="project-cover"><div class="hp-window-bar"><span class="hp-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>{{ t.preview }}</span><span aria-hidden="true">↗</span></div><img src="{% if page.image contains '://' %}{{ page.image }}{% else %}{{ page.image | relative_url }}{% endif %}" alt="{{ page.title | escape }} — {{ t.preview_caption }}" width="900" height="600" fetchpriority="high"><figcaption>{{ t.preview_caption }} · {{ page.date | date: '%Y' }}</figcaption></figure>
+      <figure class="project-cover"><div class="hp-window-bar"><span class="hp-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>{{ t.preview }}</span><span aria-hidden="true">↗</span></div>{% assign cover_alt = page.title | append: ' — ' | append: t.preview_caption %}{% include project-image.html src=page.image alt=cover_alt width=900 height=600 priority=true sizes='(max-width: 700px) calc(100vw - 36px), (max-width: 1244px) 47vw, 540px' %}<figcaption>{{ t.preview_caption }} · {{ page.date | date: '%Y' }}</figcaption></figure>
       {% endif %}
     </div>
   </header>

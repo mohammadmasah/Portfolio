@@ -49,7 +49,11 @@ permalink: /en/categories.html
     {% assign stack = curated.stack | default: details.stack %}
     <a class="hp-project catalog-card{% if post.slug == 'project-11' %} catalog-featured{% endif %}" href="{{ post.url | relative_url }}" data-categories="{{ catalog.filters | join: ' ' }}" data-search="{{ title | append: ' ' | append: description | append: ' ' | append: category | escape }} {{ details.stack | join: ' ' | escape }} {{ stack | join: ' ' | escape }}" aria-labelledby="title-{{ post.slug }}">
       <div class="hp-project-image">
-        <img src="{{ post.image | relative_url }}" alt="" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} width="680" height="400">
+        {% if post.slug == 'project-11' %}
+          {% include project-image.html src=post.image alt='' width=680 height=400 priority=true sizes='(max-width: 700px) calc(100vw - 62px), (max-width: 1244px) 48vw, 580px' %}
+        {% else %}
+          {% include project-image.html src=post.image alt='' width=680 height=400 sizes='(max-width: 700px) calc(100vw - 58px), (max-width: 1000px) 46vw, 380px' %}
+        {% endif %}
         {% if post.slug == 'project-11' %}<span class="catalog-featured-label">FEATURED PROJECT</span>{% endif %}
       </div>
       <div class="hp-project-details">

@@ -16,7 +16,7 @@
   <div class="hp-carousel-track" id="project-slides">
     {% for project in home_projects %}
     <a class="hp-project" href="{{ project.url | prepend: locale_prefix | relative_url }}" aria-labelledby="carousel-project-{{ forloop.index }}">
-      <div class="hp-project-image"><img src="{{ project.image | relative_url }}" alt="" width="800" height="500" loading="lazy"><span class="hp-project-number">0{{ forloop.index }}</span></div>
+      <div class="hp-project-image">{% include project-image.html src=project.image alt='' width=800 height=500 sizes='(max-width: 700px) calc(100vw - 54px), (max-width: 1000px) 46vw, 380px' %}<span class="hp-project-number">0{{ forloop.index }}</span></div>
       <div class="hp-project-details"><p class="hp-label">{{ project.category }}</p><h3 id="carousel-project-{{ forloop.index }}">{{ project.title }}</h3><p>{{ project.description }}</p><div class="hp-tags">{% for tech in project.stack %}<span>{{ tech }}</span>{% endfor %}</div><span class="hp-project-link">{{ carousel_view }} <span aria-hidden="true">↗</span></span></div>
     </a>
     {% endfor %}

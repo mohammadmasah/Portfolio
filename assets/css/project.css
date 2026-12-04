@@ -9,7 +9,7 @@
 .project-hero .hp-eyebrow > span { margin-inline: 8px; color: #777985; }
 .project-hero-actions { display: flex; flex-wrap: wrap; gap: 22px; align-items: center; margin-top: 28px; }
 .project-cover { border: 1px solid #3a3b47; border-radius: 10px; background: #1e1f27; overflow: hidden; margin: 0; }
-.project-cover > img { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: contain; background: #242530; }
+.project-cover img { display: block; width: 100%; height: auto; aspect-ratio: 1.5; object-fit: contain; background: #242530; }
 .project-cover figcaption { color: #a9aaba; font-size: 10px; padding: 13px 17px; border-top: 1px solid var(--hp-line); }
 .project-main { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 48px; border-top: 1px solid var(--hp-line); padding-top: 48px; padding-bottom: 55px; align-items: start; }
 .project-details { min-width: 0; scroll-margin-top: 95px; }

@@ -1,0 +1,116 @@
+{
+  "/assets/images/AltLearn-hero.png": [
+    {
+      "url": "/assets/images/AltLearn-hero-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/AltLearn-hero-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/Epitalk.png": [
+    {
+      "url": "/assets/images/Epitalk-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/Epitalk-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/Kilio1.png": [
+    {
+      "url": "/assets/images/Kilio1-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/Kilio1-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/Kilio2.png": [
+    {
+      "url": "/assets/images/Kilio2-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/Kilio2-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/Star-wars.png": [
+    {
+      "url": "/assets/images/Star-wars-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/Star-wars-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/cv.png": [
+    {
+      "url": "/assets/images/cv-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/cv-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/job-tracker-hero.png": [
+    {
+      "url": "/assets/images/job-tracker-hero-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/job-tracker-hero-1080.webp",
+      "width": 1080
+    },
+    {
+      "url": "/assets/images/job-tracker-hero-1600.webp",
+      "width": 1600
+    }
+  ],
+  "/assets/images/my-cinema.png": [
+    {
+      "url": "/assets/images/my-cinema-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/my-cinema-1080.webp",
+      "width": 1080
+    }
+  ],
+  "/assets/images/n8n-hero.png": [
+    {
+      "url": "/assets/images/n8n-hero-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/n8n-hero-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/nexus-platform.png": [
+    {
+      "url": "/assets/images/nexus-platform-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/nexus-platform-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/assets/images/spaceword.png": [
+    {
+      "url": "/assets/images/spaceword-640.webp",
+      "width": 640
+    },
+    {
+      "url": "/assets/images/spaceword-1280.webp",
+      "width": 1280
+    }
+  ]
+}
