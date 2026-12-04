@@ -1,0 +1,14 @@
+<meta name="theme-color" content="#14151a">
+<script>
+  // Apply the saved choice before styles and content can paint. Dark is the default.
+  (function () {
+    var theme = 'dark';
+    try { if (localStorage.getItem('portfolioColorTheme') === 'light') theme = 'light'; } catch (_) {}
+    document.documentElement.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#ffffff' : '#14151a';
+  }());
+</script>
+<style>
+  html[data-theme="dark"] { background: #14151a; }
+  html[data-theme="light"] { background: #fff; color-scheme: light; }
+</style>

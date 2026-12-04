@@ -1,7 +1,8 @@
 {% include locale.html %}
 <!DOCTYPE html>
-<html lang="{{ language }}">
+<html lang="{{ language }}" data-theme="dark">
 <head>
+  {% include color-theme-head.html %}
   {% include loader-head.html %}
       <!-- Google Tag Manager -->
       {% include gtm_head.html %}
@@ -43,7 +44,6 @@
   <link rel="shortcut icon" href="{{ '/assets/images/favicon/favicon.ico' | relative_url }}">
 
   <link rel="manifest" href="{{ '/assets/images/favicon/site.webmanifest' | relative_url }}">
-  <meta name="theme-color" content="#dc3545">
   <!--------------------------------------------------------------------------------------------->
 
   <!-- Font Awesome Icons -->
@@ -79,6 +79,8 @@
   {% if page.about_design %}
   <link rel="stylesheet" href="{% include asset-url.html path='/assets/css/about.css' %}">
   {% endif %}
+
+  <script src="{% include asset-url.html path='/assets/js/color-theme.js' %}" defer></script>
 
   <!-- Jquery on header to make sure everything works, the rest  of the scripts in footer for fast loading -->
   <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
@@ -131,7 +133,10 @@
         </ul>
         <div class="navbar-nav ml-auto d-flex align-items-center">
           {% include search-lunr.html %}
-          {% include language-switch.html %}
+          <div class="display-preferences">
+            {% include language-switch.html %}
+            {% include color-theme-toggle.html %}
+          </div>
         </div>
       </div>
     </div>

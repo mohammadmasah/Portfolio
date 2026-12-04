@@ -49,7 +49,9 @@
       "October",
       "November",
       "December"
-    ]
+    ],
+    "switch_to_light": "Switch to light theme",
+    "switch_to_dark": "Switch to dark theme"
   },
   "fr": {
     "projects": "Projets",
@@ -101,6 +103,8 @@
       "octobre",
       "novembre",
       "décembre"
-    ]
+    ],
+    "switch_to_light": "Activer le thème clair",
+    "switch_to_dark": "Activer le thème sombre"
   }
 }

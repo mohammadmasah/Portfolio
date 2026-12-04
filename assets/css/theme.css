@@ -1,3 +1,5 @@
+---
+---
 /*!
  * Mundana Jekyll Theme (https://www.wowthemes.net/mundana-jekyll-theme/)
  */
@@ -990,4 +992,5 @@ div.a2a_full_footer {
     border-bottom: 1px solid rgba(0,0,0,0.05);
 }
 
+{% include color-theme.css %}
 
