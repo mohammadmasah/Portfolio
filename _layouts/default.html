@@ -78,11 +78,7 @@
   {% if page.about_design %}
   <link rel="stylesheet" href="{% include asset-url.html path='/assets/css/about.css' %}">
   {% endif %}
-
   <script src="{% include asset-url.html path='/assets/js/color-theme.js' %}" defer></script>
-
-  <!-- Jquery on header to make sure everything works, the rest  of the scripts in footer for fast loading -->
-  <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
 
   {% include tracking-header.html %}
 
@@ -123,7 +119,7 @@
     <img src="{{ '/assets/images/favicon/android-chrome-512x512.png' | relative_url }}" alt="Logo" style="height: 40px; width: auto; ">
     {% endif %}
 </a>
-      <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarColor02" aria-controls="navbarColor02" aria-expanded="false" aria-label="{{ t.toggle_nav }}">
+      <button class="navbar-toggler collapsed" type="button" aria-controls="navbarColor02" aria-expanded="false" aria-label="{{ t.toggle_nav }}">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="navbar-collapse collapse" id="navbarColor02">
@@ -172,10 +168,7 @@
     </div>
   </footer>
 -->
-  <!-- Scripts: popper, bootstrap, theme, lunr -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js" integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut" crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js" integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k" crossorigin="anonymous"></script>
-  <script src="{% include asset-url.html path='/assets/js/theme.js' %}"></script>
+  <script src="{% include asset-url.html path='/assets/js/theme.js' %}" defer></script>
 
   {% include tracking-footer.html %}
 
