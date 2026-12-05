@@ -61,7 +61,7 @@ def file_for(url):
 slugs = [p.stem for p in Path('_projects_en').glob('*.md')]
 project_count = len(slugs)
 assert project_count == len(list(Path('_posts').glob('*.md'))) > 0
-routes = ['/', '/about.html', '/contact.html', '/categories.html', '/privacy-policy.html',
+routes = ['/', '/about.html', '/parcours.html', '/contact.html', '/categories.html', '/privacy-policy.html',
           '/tags.html', '/authors-list.html', '/author-jane.html', '/author-sal.html', '/404.html']
 routes += [f'/{slug}/' for slug in slugs]
 for route in routes:
@@ -98,8 +98,8 @@ for route in routes:
                 assert version[0] == expected_asset_version, (url, asset)
             asset_versions.add(version[0])
         documents = json.loads(page.search_text)
-        assert len(documents) == project_count + 4, (url, 'search document count', len(documents))
-        assert len({doc['url'] for doc in documents}) == project_count + 4
+        assert len(documents) == project_count + 5, (url, 'search document count', len(documents))
+        assert len({doc['url'] for doc in documents}) == project_count + 5
         assert all(doc['url'].startswith('/en/') == (lang == 'en') for doc in documents), url
         assert all(file_for(doc['url']).is_file() for doc in documents), url
         if route == '/categories.html':

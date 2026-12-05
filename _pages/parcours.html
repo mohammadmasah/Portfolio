@@ -1,0 +1,43 @@
+---
+title: Parcours
+layout: default
+home_design: true
+about_design: true
+searchable: true
+description: "De mes études de droit à Kaboul au développement web et à l’automatisation IA à Paris."
+fr_url: /parcours.html
+en_url: /en/parcours.html
+lang: fr
+locale: fr_FR
+permalink: /parcours.html
+---
+{% include locale.html %}
+<div class="portfolio-home about-page journey-page">
+  <section class="about-story journey-story hp-shell" aria-labelledby="journey-title">
+    <div class="about-section-heading">
+      <p class="hp-eyebrow">MON PARCOURS</p>
+      <h1 id="journey-title">Du droit<br> <em>au code.</em></h1>
+      <p>De mes études de droit à Kaboul au développement web et à l’automatisation IA à Paris.</p>
+    </div>
+    <div class="journey-education">
+      <h2 id="journey-education-title">Études et formations</h2>
+      <ol class="about-timeline" aria-labelledby="journey-education-title">
+      <li><div class="journey-media">{% include journey-photo.html name="ansari" alt="Cérémonie de remise des diplômes à l’Université Khajeh Abdullah Ansari" %}<span class="about-step" aria-hidden="true">01</span></div><div class="journey-card-body"><span class="hp-label">2024 · KABOUL, AFGHANISTAN</span><h2>Licence en droit et sciences politiques</h2><p class="journey-institution">Université Khajeh Abdullah Ansari</p></div></li>
+      <li><div class="journey-media">{% include journey-photo.html name="fdj" alt="Siège de FDJ au crépuscule" %}<span class="about-step" aria-hidden="true">02</span></div><div class="journey-card-body"><span class="hp-label">FORMATION LINGUISTIQUE · PARIS, FRANCE</span><h2>Français langue étrangère<br> Niveau B2</h2><p class="journey-institution">FDJ United</p></div></li>
+      <li><div class="journey-media">{% include journey-photo.html name="epitech" alt="Mohammad Masah à l’Epitech Summit" %}<span class="about-step" aria-hidden="true">03</span></div><div class="journey-card-body"><span class="hp-label">DEPUIS 2025 · PARIS, FRANCE</span><h2>Développement web full-stack et automatisation IA</h2><p class="journey-institution">Epitech Paris</p></div></li>
+      </ol>
+    </div>
+  </section>
+  <section class="journey-experience hp-shell" aria-labelledby="journey-experience-title">
+    <h2 id="journey-experience-title">Expérience professionnelle</h2>
+    <article class="journey-work-card">
+      <div class="journey-media journey-media-logo">{% include journey-photo.html name="medica-mondiale" alt="Medica Mondiale" %}</div>
+      <div class="journey-card-body">
+        <p class="hp-label">2018–2021 · KABOUL, AFGHANISTAN</p>
+        <h3>Coordination de projets humanitaires</h3>
+        <p class="journey-institution">Medica Mondiale</p>
+      </div>
+    </article>
+  </section>
+  <footer class="hp-footer hp-shell"><span>Mohammad Masah</span><a class="hp-text-link" href="{{ '/categories.html#see-more' | prepend: locale_prefix | relative_url }}">{{ t.all_projects }} <span aria-hidden="true">↗</span></a></footer>
+</div>

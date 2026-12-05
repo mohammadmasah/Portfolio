@@ -1,0 +1,6 @@
+<img class="journey-photo" src="{{ '/assets/images/parcours/' | append: include.name | append: '-480.webp' | relative_url }}"
+  srcset="{{ '/assets/images/parcours/' | append: include.name | append: '-480.webp' | relative_url }} 480w, {{ '/assets/images/parcours/' | append: include.name | append: '-960.webp' | relative_url }} 960w"
+  sizes="{% if include.name == 'medica-mondiale' %}(max-width: 640px) 75vw, 260px{% else %}(max-width: 760px) calc(100vw - 36px), (max-width: 1244px) 30vw, 380px{% endif %}"
+  width="480" height="270"
+  {% if include.name == 'medica-mondiale' %}loading="lazy"{% else %}loading="eager" fetchpriority="high"{% endif %}
+  decoding="async" alt="{{ include.alt | escape }}">

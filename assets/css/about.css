@@ -64,3 +64,130 @@
   .about-connect h2 { font-size: 27px; }
   .about-connect-actions { align-items: flex-start; }
 }
+
+/* Let the journey fill the space under the fixed header and grow if it needs to. */
+.journey-page {
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  min-height: calc(100vh - var(--hp-header-height));
+  min-height: calc(100svh - var(--hp-header-height));
+}
+.journey-story {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: clamp(24px, 2.5vw, 28px);
+  padding-block: clamp(28px, 4vh, 56px);
+  border: 0;
+}
+.journey-story .about-section-heading { max-width: 650px; }
+.journey-story #journey-title { font-size: clamp(40px, 6vw, 74px); line-height: 1.02; margin-bottom: 0; }
+.journey-story .about-section-heading > p:last-child { font-size: 15px; max-width: 48ch; }
+.journey-story .about-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+}
+.journey-story .about-timeline li,
+.journey-work-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--hp-line);
+  border-radius: 12px;
+  background: var(--hp-surface);
+}
+.journey-story .about-timeline li {
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+}
+.journey-story .about-timeline li::before { content: none; }
+.journey-page .journey-card-body .hp-label {
+  display: inline-block;
+  max-width: 100%;
+  margin-bottom: 9px;
+  padding: 3px 6px;
+  border: 1px solid color-mix(in srgb, var(--hp-accent) 45%, transparent);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--hp-accent) 9%, transparent);
+  color: var(--hp-accent);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: .06em;
+}
+.journey-page .journey-card-body :is(h2, h3) {
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 650 !important;
+  letter-spacing: -.035em !important;
+  line-height: 1.2;
+  margin-block: 0 8px;
+}
+.journey-page .journey-card-body p:not(.hp-label) { color: var(--hp-muted); font-size: 13px; line-height: 1.9; margin: 0; }
+.journey-page .journey-card-body p + p:not(.hp-label) { margin-top: 6px; }
+.journey-story .about-timeline strong { color: inherit; }
+
+@media (max-width: 760px) {
+  .journey-story .about-timeline { grid-template-columns: 1fr; }
+}
+
+.journey-story #journey-title br { display: none; }
+.journey-media { position: relative; border-bottom: 1px solid var(--hp-line); }
+.journey-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.journey-education .journey-media { width: 100%; aspect-ratio: 16 / 9; flex: none; overflow: hidden; }
+.journey-education .journey-photo { position: absolute; inset: 0; height: 100%; }
+.journey-media .about-step {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 30px;
+  height: 30px;
+  color: #fff;
+  background: #14151ae8;
+  border-color: #ffffff55;
+}
+.journey-card-body { padding: clamp(16px, 2vw, 24px); }
+
+.journey-media-logo .journey-photo {
+  box-sizing: border-box;
+  padding: clamp(18px, 3vw, 36px);
+  object-fit: contain;
+  background: #fff;
+}
+
+.journey-experience {
+  padding-block: clamp(36px, 6vw, 72px);
+  border-top: 1px solid var(--hp-line);
+}
+.journey-page :is(.journey-education, .journey-experience) > h2 { margin-bottom: 24px; }
+.journey-work-card {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  align-items: center;
+  max-width: 900px;
+  font: inherit;
+}
+.journey-work-card .journey-media { align-self: stretch; display: grid; align-items: center; background: #fff; border: 0; }
+.journey-work-card .journey-media-logo .journey-photo { margin: 0; padding: clamp(16px, 2vw, 28px); }
+@media (max-width: 640px) {
+  .journey-work-card { grid-template-columns: minmax(0, 1fr); }
+  .journey-work-card .journey-photo { max-height: 160px; }
+}
+
+.journey-page .journey-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.journey-page .journey-card-body :is(h2, h3) { margin-bottom: 11px; }
+.journey-page .journey-card-body .journey-institution {
+  margin: auto 0 0;
+  padding: 3px 7px;
+  border-inline-start: 2px solid var(--hp-accent);
+  border-radius: 0 5px 5px 0;
+  background: color-mix(in srgb, var(--hp-accent) 9%, transparent);
+  color: var(--hp-accent);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+}
