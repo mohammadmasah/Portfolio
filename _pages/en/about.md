@@ -18,10 +18,10 @@ permalink: /en/about.html
     <div class="about-introduction">
       <p class="hp-eyebrow">ABOUT ME</p>
       <h1 id="about-title">Mohammad Masah</h1>
+      <p class="about-opportunity"><strong>Seeking work-study</strong> <span>Web development / AI automation</span></p>
       <p class="about-lead">I’m a second-year full-stack web development student at Epitech Paris. I work on web applications, APIs and automation tools. I built <a class="about-inline-link" href="{{ '/project-11/' | prepend: locale_prefix | relative_url }}">TrackIt</a> to help people track job applications and prepare for interviews with an AI assistant.</p>
       <p class="about-summary">Before moving into software development, I studied law and political science and worked in humanitarian project coordination in Kabul. <a class="about-inline-link" href="{{ '/parcours.html' | prepend: locale_prefix | relative_url }}">Learn more about my journey</a>.</p>
-      <div class="hp-actions"><a class="hp-button" href="{{ '/contact.html' | prepend: locale_prefix | relative_url }}">Let’s connect <span aria-hidden="true">↗</span></a><a class="hp-button hp-button-secondary" href="{{ '/assets/docs/MASAH_Mohammad Haroon_CV.pdf' | relative_url }}">View résumé <span aria-hidden="true">↓</span></a></div>
-      <p class="about-opportunity">Interested in a work-study opportunity in web development.</p>
+      <div class="hp-actions"><a class="hp-button" href="{{ '/contact.html' | prepend: locale_prefix | relative_url }}">Discuss a work-study opportunity <span aria-hidden="true">↗</span></a><a class="hp-button hp-button-secondary" href="{{ '/assets/docs/MASAH_Mohammad Haroon_CV.pdf' | relative_url }}">View résumé <span aria-hidden="true">↓</span></a></div>
     </div>
     <aside class="about-profile" aria-label="Profile at a glance">
       <div class="hp-window-bar"><span class="hp-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>THE PERSON BEHIND THE CODE</span><span aria-hidden="true">&lt;/&gt;</span></div>

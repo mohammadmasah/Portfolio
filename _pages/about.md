@@ -18,10 +18,10 @@ permalink: /about.html
     <div class="about-introduction">
       <p class="hp-eyebrow">À PROPOS</p>
       <h1 id="about-title">Mohammad Masah</h1>
+      <p class="about-opportunity"><strong>Alternance recherchée</strong> <span>Développement web / Automatisation IA</span></p>
       <p class="about-lead">Je suis en deuxième année de développement web full-stack à Epitech Paris. Je travaille sur des applications web, des API et des outils d’automatisation. Avec <a class="about-inline-link" href="{{ '/project-11/' | prepend: locale_prefix | relative_url }}">TrackIt</a>, j’ai développé une application pour suivre les candidatures et préparer les entretiens avec un assistant IA.</p>
       <p class="about-summary">Avant de me tourner vers le développement, j’ai étudié le droit et les sciences politiques, puis travaillé dans la coordination de projets humanitaires à Kaboul. <a class="about-inline-link" href="{{ '/parcours.html' | prepend: locale_prefix | relative_url }}">En savoir plus sur mon parcours</a>.</p>
-      <div class="hp-actions"><a class="hp-button" href="{{ '/contact.html' | prepend: locale_prefix | relative_url }}">Faisons connaissance <span aria-hidden="true">↗</span></a><a class="hp-button hp-button-secondary" href="{{ '/assets/docs/MASAH_Mohammad Haroon_CV.pdf' | relative_url }}">Voir mon CV <span aria-hidden="true">↓</span></a></div>
-      <p class="about-opportunity">À la recherche d’une opportunité d’alternance en développement web.</p>
+      <div class="hp-actions"><a class="hp-button" href="{{ '/contact.html' | prepend: locale_prefix | relative_url }}">Échanger sur une alternance <span aria-hidden="true">↗</span></a><a class="hp-button hp-button-secondary" href="{{ '/assets/docs/MASAH_Mohammad Haroon_CV.pdf' | relative_url }}">Voir mon CV <span aria-hidden="true">↓</span></a></div>
     </div>
     <aside class="about-profile" aria-label="Mon profil en bref">
       <div class="hp-window-bar"><span class="hp-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>LA PERSONNE DERRIÈRE LE CODE</span><span aria-hidden="true">&lt;/&gt;</span></div>

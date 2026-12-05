@@ -102,6 +102,7 @@ html[data-theme="light"] .hp-project-image { border-radius: 8px; }
 html[data-theme="light"] :is(.hp-tags span, .project-tech-list small) { color: var(--light-text); background: #f4f6fa; border-color: #d7dce5; border-radius: 6px; }
 html[data-theme="light"] .hp-button { background: var(--light-accent); border-color: var(--light-accent); border-radius: 8px; color: #fff !important; }
 html[data-theme="light"] .hp-button:hover { background: #8c203e; border-color: #8c203e; }
+html[data-theme="light"] .about-opportunity strong { color: #fff; }
 html[data-theme="light"] .hp-button-secondary { background: transparent; border-color: #aab2c0; color: var(--light-text) !important; }
 html[data-theme="light"] .hp-button-secondary:hover { background: #f0f2f6; border-color: var(--light-accent); }
 html[data-theme="light"] .hp-dot { background: #287c54; }
