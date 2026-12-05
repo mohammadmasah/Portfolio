@@ -1,3 +1,4 @@
-<li class="nav-item mx-2"><a class="nav-link nav-link-luxury" href="{{ '/categories.html#see-more' | prepend: locale_prefix | relative_url }}">{{ t.projects }}</a></li>
-<li class="nav-item mx-2"><a class="nav-link nav-link-luxury" href="{{ '/contact.html' | prepend: locale_prefix | relative_url }}">{{ t.contact }}</a></li>
 <li class="nav-item mx-2"><a class="nav-link nav-link-luxury" href="{{ '/about.html' | prepend: locale_prefix | relative_url }}">{{ t.about }}</a></li>
+<li class="nav-item mx-2"><a class="nav-link nav-link-luxury" href="{{ '/categories.html#see-more' | prepend: locale_prefix | relative_url }}">{{ t.projects }}</a></li>
+<li class="nav-item mx-2"><a class="nav-link nav-link-luxury" href="{{ '/parcours.html' | prepend: locale_prefix | relative_url }}"{% if page.fr_url == '/parcours.html' %} aria-current="page"{% endif %}>{{ t.journey }}</a></li>
+<li class="nav-item mx-2"><a class="nav-link nav-link-luxury" href="{{ '/contact.html' | prepend: locale_prefix | relative_url }}">{{ t.contact }}</a></li>
