@@ -2,8 +2,6 @@
 .about-introduction .hp-eyebrow { margin-bottom: 20px; }
 .about-page h1 { font-size: clamp(36px, 3.8vw, 52px); line-height: 1.13; font-weight: 650 !important; letter-spacing: -.04em !important; margin-bottom: 24px; }
 .about-page h1 em { color: var(--hp-accent); font-style: normal; }
-.about-role { font-size: 15px; font-weight: 500; line-height: 1.7; margin-bottom: 22px; }
-.about-role > span { color: #777785; padding-inline: 8px; }
 .about-lead, .about-summary { color: var(--hp-muted); font-size: 14px; line-height: 1.9; max-width: 550px; margin-bottom: 16px; }
 .about-summary { margin-bottom: 28px; }
 .about-opportunity { color: var(--hp-muted); font-size: 11px; line-height: 1.7; margin: 18px 0 0; }
@@ -190,4 +188,10 @@
   font-size: 13px;
   font-weight: 650;
   line-height: 1.4;
+}
+
+.about-introduction .about-inline-link {
+  color: var(--hp-accent);
+  text-decoration: underline;
+  text-underline-offset: .16em;
 }
