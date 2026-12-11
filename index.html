@@ -17,7 +17,7 @@ permalink: /
     <div class="hp-hero-copy">
       <h1 id="hero-title" class="hp-hero-title">Développeur Web Full-Stack <em>&amp; Automatisation IA</em></h1>
       <p class="hp-intro">En deuxième année à Epitech Paris, je cherche une alternance en développement web et automatisation IA.</p>
-      <div class="hp-actions"><a class="hp-button" href="#projects">Découvrir mes projets <span aria-hidden="true">↗</span></a><a class="hp-button hp-button-secondary" href="{{ '/assets/docs/MASAH_Mohammad Haroon_CV.pdf' | relative_url }}">Voir mon CV <span aria-hidden="true">↓</span></a></div>
+      <div class="hp-actions"><a class="hp-button" href="{{ '/categories.html' | prepend: locale_prefix | relative_url }}">Découvrir mes projets <span aria-hidden="true">↗</span></a><a class="hp-button hp-button-secondary" href="{{ '/assets/docs/MASAH_Mohammad Haroon_CV.pdf' | relative_url }}">Voir mon CV <span aria-hidden="true">↓</span></a></div>
       <div class="hp-proof"><div><strong class="hp-project-count"><span class="sr-only">+10</span><span data-project-count aria-hidden="true">+10</span></strong><span>Projets documentés</span></div><div><strong>Web + IA</strong><span>Applications et automatisation</span></div><div><strong>Epitech</strong><span>Étudiant en développement web</span></div></div>
     </div>
     {% assign spotlight = home_projects | where: "url", "/project-11/" | first %}
