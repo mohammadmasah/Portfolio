@@ -2,6 +2,37 @@
   const catalog = document.querySelector('.project-catalog');
   if (!catalog) return;
 
+  const reel = catalog.querySelector('.catalog-reel');
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  reel.setAttribute('role', 'button');
+  reel.tabIndex = 0;
+  function updatePlayback() {
+    reel.setAttribute('aria-pressed', String(!reel.paused));
+  }
+  function togglePlayback() {
+    if (reel.paused) reel.play().catch(updatePlayback);
+    else reel.pause();
+  }
+  updatePlayback();
+  reel.addEventListener('click', togglePlayback);
+  reel.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      if (!event.repeat) togglePlayback();
+    }
+  });
+  reel.addEventListener('play', updatePlayback);
+  reel.addEventListener('pause', updatePlayback);
+  function playPreview() {
+    if (motion.matches || navigator.connection?.saveData) return;
+    reel.play().catch(() => {});
+  }
+  motion.addEventListener('change', () => {
+    if (motion.matches) reel.pause();
+  });
+  if (document.readyState === 'complete') playPreview();
+  else window.addEventListener('load', playPreview, { once: true });
+
   const controls = catalog.querySelector('.catalog-controls');
   const buttons = Array.from(catalog.querySelectorAll('[data-filter]'));
   const search = catalog.querySelector('#catalog-search');
