@@ -27,25 +27,23 @@ permalink: /contact.html
     </section>
 
     <section class="contact-form-panel" aria-labelledby="contact-form-title">
-      <div class="hp-window-bar"><span class="hp-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>PARLONS DE VOTRE PROJET</span><span aria-hidden="true">↗</span></div>
+      <div class="hp-window-bar"><span class="hp-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span aria-hidden="true">↗</span></div>
       <div class="contact-form-body">
-        <h2 id="contact-form-title">Parlez-moi de votre idée.</h2>
-        <p class="contact-form-intro">Quelques mots de contexte pour commencer.</p>
+        <h2 id="contact-form-title">Votre message</h2>
         <form id="contact-form" action="https://formspree.io/f/mqeezkgz" method="POST">
           <div class="contact-field-row">
             <div class="contact-field"><label for="contact-name">Votre nom <span aria-hidden="true">*</span></label><input id="contact-name" type="text" name="name" autocomplete="name" placeholder="Alex Martin" required maxlength="120"></div>
             <div class="contact-field"><label for="contact-email">Adresse e-mail <span aria-hidden="true">*</span></label><input id="contact-email" type="email" name="_replyto" autocomplete="email" placeholder="alex@example.com" required maxlength="254"></div>
           </div>
           <div class="contact-field"><label for="contact-subject">Objet <span class="contact-optional">(facultatif)</span></label><input id="contact-subject" type="text" name="subject" placeholder="Un projet, une opportunité, une question…" maxlength="200"></div>
-          <div class="contact-field"><label for="contact-message">Votre message <span aria-hidden="true">*</span></label><textarea id="contact-message" name="message" rows="6" placeholder="Que souhaitez-vous créer ou aborder ?" required maxlength="10000"></textarea></div>
+          <div class="contact-field"><label for="contact-message">Votre message <span aria-hidden="true">*</span></label><textarea id="contact-message" name="message" rows="6" required maxlength="10000"></textarea></div>
           <div class="contact-submit-row"><span>Les champs marqués * sont obligatoires.</span><button class="hp-button" id="contact-submit" type="submit"><span id="contact-submit-label">Envoyer le message</span><span aria-hidden="true">↗</span></button></div>
           <p class="contact-feedback" id="contact-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
-          <p class="contact-form-note">Votre nom et votre e-mail me permettent de vous répondre.</p>
         </form>
       </div>
     </section>
   </div>
-  <div class="contact-work"><span>Envie de découvrir mes réalisations ?</span><a class="hp-text-link" href="{{ '/categories.html#see-more' | prepend: locale_prefix | relative_url }}">Découvrir mes projets <span aria-hidden="true">↗</span></a></div>
+  <div class="contact-work"><a class="hp-text-link" href="{{ '/categories.html#see-more' | prepend: locale_prefix | relative_url }}">Découvrir mes projets <span aria-hidden="true">↗</span></a></div>
   <footer class="hp-footer"><span>© {{ site.time | date: '%Y' }} Mohammad Masah</span><div><a href="{{ '/' | prepend: locale_prefix | relative_url }}">Accueil</a><a href="{{ '/assets/docs/MASAH_Mohammad Haroon_CV.pdf' | relative_url }}">Voir mon CV ↗</a></div></footer>
 </div>
 <script src="{% include asset-url.html path='/assets/js/contact.js' %}" defer></script>
