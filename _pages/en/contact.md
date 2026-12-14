@@ -16,14 +16,12 @@ permalink: /en/contact.html
 <div class="portfolio-home contact-page hp-shell">
   <div class="contact-layout">
     <section class="contact-intro" aria-labelledby="contact-title">
-      <p class="hp-eyebrow">LET’S CONNECT</p>
-      <h1 id="contact-title">Let’s build<br>something <em>useful.</em></h1>
-      <p class="contact-lead">Have an idea, a technical challenge, or a work-study opportunity? I’d love to hear about it.</p>
-      <div class="contact-specialties" aria-label="Areas of interest"><span>Backend development</span><span>AI & automation</span><span>Web applications</span></div>
+      <h1 id="contact-title">Contact</h1>
+      <p class="contact-lead">I’m looking for an apprenticeship in web development and AI automation.</p>
       <div class="contact-channels">
         <a class="contact-channel contact-email" href="mailto:{{ site.email }}"><span class="contact-channel-icon" aria-hidden="true">@</span><span><span class="contact-channel-label">EMAIL ME DIRECTLY</span><strong>{{ site.email }}</strong></span><span class="contact-channel-arrow" aria-hidden="true">↗</span></a>
-        <a class="contact-channel" href="https://www.linkedin.com/in/mohammad-masah"><span class="contact-channel-icon" aria-hidden="true"><i class="fab fa-linkedin-in"></i></span><span><span class="contact-channel-label">LINKEDIN</span><strong>Let’s connect professionally</strong></span><span class="contact-channel-arrow" aria-hidden="true">↗</span></a>
-        <a class="contact-channel" href="https://github.com/mohammadmasah"><span class="contact-channel-icon" aria-hidden="true"><i class="fab fa-github"></i></span><span><span class="contact-channel-label">GITHUB</span><strong>Explore my code & contributions</strong></span><span class="contact-channel-arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-channel" href="https://www.linkedin.com/in/mohammad-masah"><span class="contact-channel-icon" aria-hidden="true"><i class="fab fa-linkedin-in"></i></span><span><span class="contact-channel-label">LINKEDIN</span><strong>Mohammad Masah</strong></span><span class="contact-channel-arrow" aria-hidden="true">↗</span></a>
+        <a class="contact-channel" href="https://github.com/mohammadmasah"><span class="contact-channel-icon" aria-hidden="true"><i class="fab fa-github"></i></span><span><span class="contact-channel-label">GITHUB</span><strong>mohammadmasah</strong></span><span class="contact-channel-arrow" aria-hidden="true">↗</span></a>
       </div>
       <div class="contact-location"><span aria-hidden="true">◎</span> Based in France <span class="contact-location-divider" aria-hidden="true">/</span> Epitech student</div>
     </section>
